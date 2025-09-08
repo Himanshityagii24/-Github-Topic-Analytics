@@ -46,9 +46,5 @@ You can open the `.pbix` file using Power BI Desktop to explore dynamic visuals 
 
 ---
 
-## How to Use
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/amarjeet0205/Github-Topic-Analytics.git
 
